@@ -1,2 +1,2 @@
-# JohnMarkInoc.github.io
+# JohnMarkInoc
 Portfolio
